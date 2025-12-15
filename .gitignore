@@ -1,0 +1,4 @@
+data/
+*.conll
+*.en
+*.zh
